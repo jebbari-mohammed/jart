@@ -33,6 +33,7 @@ public class Main {
             new Point(420, 450),
             new Point(400, 350)
         );
+        
         pentagon.draw(image);
 
         // for (int i = 0; i < 50; i++) {

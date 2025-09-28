@@ -18,6 +18,7 @@ public class Pentagon implements Drawable {
         this.p4 = p4;
         this.p5 = p5;
         this.color = new Color(255, 255, 255);
+    
     }
 
     public void draw(Displayable image) {
