@@ -5,6 +5,7 @@ import geometrical_shapes.rendring.Image;
 import geometrical_shapes.shapes.Point;
 import geometrical_shapes.shapes.Triangle;
 import geometrical_shapes.shapes.Rectangle;
+import geometrical_shapes.shapes.Pentagon;
 
 interface Displayable {
     void display(int x, int y, Color color);
@@ -23,6 +24,16 @@ public class Main {
         rectangle.draw(image);
         Triangle triangle = new Triangle(new Point(100, 100), new Point(900, 900), new Point(100, 900));
         triangle.draw(image);
+        
+        // Create a pentagon with 5 specific points
+        Pentagon pentagon = new Pentagon(
+            new Point(500, 300),
+            new Point(600, 350),
+            new Point(580, 450),
+            new Point(420, 450),
+            new Point(400, 350)
+        );
+        pentagon.draw(image);
 
         // for (int i = 0; i < 50; i++) {
         //     Circle circle = Circle.random(image.getWidth(), image.getHeight());
