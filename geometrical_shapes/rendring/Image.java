@@ -1,14 +1,17 @@
+package geometrical_shapes.rendring;
 import java.awt.image.*;
 import java.io.File;
 
 import javax.imageio.ImageIO;
+
+import geometrical_shapes.*;
 
 import java.awt.*;
 
 public class Image implements Displayable {
     private java.awt.image.BufferedImage canvas;
 
-    Image(int w, int h) {
+    public Image(int w, int h) {
         this.canvas = new BufferedImage(w, h, BufferedImage.TYPE_INT_RGB);
     }
 

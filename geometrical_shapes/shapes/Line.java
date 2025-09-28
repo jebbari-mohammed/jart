@@ -1,11 +1,14 @@
+package geometrical_shapes.shapes;
 import java.awt.Color;
+
+import geometrical_shapes.*;
 
 public class Line implements Drawable {
     Point start;
     Point end;
     Color color;
 
-    Line(Point start, Point end) {
+    public Line(Point start, Point end) {
         this.start = start;
         this.end = end;
         this.color = new Color(255, 255, 255);

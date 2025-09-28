@@ -1,4 +1,9 @@
+
 import java.awt.Color;
+
+import geometrical_shapes.rendring.Image;
+import geometrical_shapes.shapes.Point;
+import geometrical_shapes.shapes.Triangle;
 
 interface Displayable {
     void display(int x, int y, Color color);
